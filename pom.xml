@@ -24,7 +24,7 @@
         <spring-boot.run.skip>true</spring-boot.run.skip>
         <junit.version>5.10.2</junit.version>
         <testcontainers.version>1.20.1</testcontainers.version>
-        <mapstruct.version>1.5.5.Final</mapstruct.version>
+        <mapstruct.version>1.6.3</mapstruct.version>
     </properties>
 
     <dependencyManagement>
